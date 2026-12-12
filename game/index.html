@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwick — The Cartographer's Maze</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; min-height: 100%;
+    background: #071018 radial-gradient(1100px 640px at 50% 32%, #12303c 0%, #071018 62%);
+    color: #f3e9d2; font-family: Georgia, "Times New Roman", serif;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    min-height: 100vh; overflow: hidden; user-select: none;
+  }
+  h1 {
+    margin: 10px 0 2px; font-size: 30px; letter-spacing: 6px; font-weight: 700;
+    color: #ffd98a; text-shadow: 0 0 22px rgba(255, 170, 60, .45), 0 2px 0 #000;
+  }
+  .sub { margin: 0 0 10px; font-style: italic; color: #b9c9c4; font-size: 15px; letter-spacing: 1px; }
+  #wrap {
+    position: relative; border-radius: 14px; padding: 8px;
+    background: linear-gradient(160deg, #3a2a18, #191007 55%, #2c1f10);
+    box-shadow: 0 24px 70px rgba(0,0,0,.75), inset 0 0 0 1px rgba(255,217,138,.35);
+  }
+  canvas { display: block; border-radius: 8px; background: #0a141c; cursor: crosshair; }
+  .hint { margin-top: 10px; font-size: 13.5px; color: #9db4ad; letter-spacing: .4px; }
+  .hint b { color: #ffd98a; font-weight: 600; }
+</style>
+</head>
+<body>
+  <h1>EMBERWICK</h1>
+  <p class="sub">The Cartographer's Maze — chart the dark, mind the wisps, find the gate.</p>
+  <div id="wrap"><canvas id="game" width="1000" height="640"></canvas></div>
+  <p class="hint"><b>WASD / arrows</b> walk &nbsp;·&nbsp; <b>Shift</b> dash &nbsp;·&nbsp; <b>Click</b> chart a path &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> sound &nbsp;·&nbsp; <b>R</b> new maze</p>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
